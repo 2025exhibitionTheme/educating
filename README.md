@@ -1,0 +1,2 @@
+# educating
+theme-educating
